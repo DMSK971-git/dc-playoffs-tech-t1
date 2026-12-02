@@ -9,13 +9,12 @@ Le brief fait foi. Les rôles et les créneaux de travail ci-dessous sont des pr
 - Vérifier Learn et désigner une personne qui dépose, avec une deuxième en secours. Récupérer le lien officiel DigitImpact dès qu’il est communiqué.
 - **Mercredi, après 17 h :** lire le brief, noter le livrable exact, les contraintes et les critères. En 15 minutes, écrire une première phrase de cadrage : « Pour [public], notre solution doit permettre [action], avec comme preuve [résultat observable]. »
 - Utiliser la [fiche Activ’Action](fiche-activaction.md) et les [hypothèses et requêtes de départ](hypotheses-j1-activaction.md) uniquement pour préparer les questions. Ne lancer aucun prototype avant de connaître le besoin.
-- **Reporter :** Tech T1 reste en amphi. Le relais Tech est Erwan (T2). Une personne de T1 rassemble les questions et obtient son retour avant de figer le parcours. Priorité : public précis, exemple concret, action attendue et définition de la réussite. Si un point reste ouvert, le noter comme hypothèse.
 
 ## 2. Qui fait quoi et qui attend quoi ?
 
 | Rôle à attribuer | Première action | Dépendance et résultat attendu |
 | --- | --- | --- |
-| Coordination et retour client | Résumer le brief, transmettre les questions au reporter. | Confirme le public, le parcours et le critère de réussite. L’équipe s’appuie sur ce cadrage. |
+| Coordination et retour client | Résumer le brief et centraliser les questions de l’équipe. | Confirme le public, le parcours et le critère de réussite. L’équipe s’appuie sur ce cadrage. |
 | Interface et démo (Damien proposé) | Dessiner le parcours et le monter avec un exemple fictif. | S’accorde avec la logique sur ce qui entre, ce qui sort et ce qui s’affiche en cas d’erreur. Peut démarrer sans attendre l’intégration. |
 | Logique et intégration | Fournir un exemple d’entrée, de sortie et d’erreur ; construire le traitement. | Branche le traitement à l’interface. Documente le lancement et les dépendances. |
 | Données et tests | Préparer un cas normal, un cas d’échec et leurs résultats attendus. | Teste le parcours intégré et conserve les preuves. Renseigne les observations utiles à DigitImpact. |
