@@ -1,0 +1,52 @@
+name: Démonstrations Tech T1 · GitHub Pages
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publier après vérification (Pages doit être configuré sur GitHub Actions)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tech-t1-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assembler uniquement les pages publiques autorisées
+        id: build
+        shell: bash
+        run: |
+          site="$(bash tests/build-pages.sh)"
+          test -s "$site/index.html"
+          echo "path=$site" >> "$GITHUB_OUTPUT"
+      - name: Préparer l’archive Pages
+        if: inputs.publish
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ steps.build.outputs.path }}
+
+  deploy:
+    if: inputs.publish && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publier sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
