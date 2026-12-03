@@ -9,13 +9,13 @@ DC Playoffs B3 · J1 · Scénario 2 : modernisation ciblée, outils existants co
 | [docs/architecture/](docs/architecture/) | D04, architecture de la démo et conditions de mise en service |
 | [sites/](sites/) | Portail GitHub Pages et entrées des prototypes .org/.co |
 | [co-explo/](co-explo/) | Prototype HTML et kit de reprise dans Joomla |
-| [activaction-pilot/](activaction-pilot/) | Structure de la future démo de Pilot, sans code de production |
+| [activaction-pilot/](activaction-pilot/) | Démo cliquable de Pilot sur données fictives, sans code de production |
 | [tests/](tests/) | Plan de recette et cas attendus, pas un relevé de tests exécutés |
 
 Pour visualiser Co-Explo, télécharger puis ouvrir `co-explo/index.html` dans un navigateur. Aucun site officiel n’a été modifié. Le prototype ne recueille aucune donnée ; ses liens renvoient vers le site de l’association.
 
 ## Démonstrations sur GitHub Pages
-GitHub Pages remplace Vercel pour les prototypes statiques. Les sites officiels et Joomla ne changent pas. Les entrées .org, Ateliers, .co et Pilot sont **provisoires** ; la maquette Co-Explo existe déjà.
+GitHub Pages remplace Vercel pour les prototypes statiques. Les sites officiels et Joomla ne changent pas. Les entrées .org, Ateliers et .co sont **provisoires** ; les maquettes Co-Explo et Pilot sont disponibles. Pilot n’est connecté à aucun service de production.
 
 | Page | Fichier source | Route du portail |
 |---|---|---|
